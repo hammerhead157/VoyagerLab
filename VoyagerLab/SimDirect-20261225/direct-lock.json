@@ -1,0 +1,27 @@
+{
+  "sha256": {
+    "direct.py": "84db424e5f5a87a4abd50ac3f248c33e610ae3e5b7bf83557e0d20ded1b953c4",
+    "inspect36.py": "f3f7f3815c600312e4e129eb03b7d7ca58d5c817e34d3c73a7bdcc0d457d05a0",
+    "audit.py": "fcc52eccaa3037a1411cbf7db000502680e3a994bd479bd6ac8821acca60ee75",
+    "freeze.json": "be3e059741742697088cfd2ae418ae0293271db8e33175631b02edd08482440b",
+    "trace.vt": "0ac75334665dacef28ddec2bd8bdf222e423a37c9866070886108fef6f7413ca",
+    "base16.rom": "26dfdc2b3d4e3ad72a1a5b5db1d047762f488388d75a78ed352cf927e867616e",
+    "base18.rom": "cef3a6535371b527349a7885b5905451e1b182d839b0abee6b6f0d14b78cc130",
+    "tiny16.rom": "11c63b1710d3fd660ae5077653aafe53683482257f597e5f1a64ef67477ff901",
+    "tiny18.rom": "732f297d9727d41cef5f101b56fd0751cd88266b667d01e786327ad3a8d4e752",
+    "trace36.bin": "75dadc919523807d4b9af6d8cb32ceca5e369580615809d13108c0136264d694",
+    "direct16.rom": "bf60641f67664f9f2613698f41b53833b969e5dcdb7c3d5fdea26102902a65c1",
+    "direct18.rom": "bf60641f67664f9f2613698f41b53833b969e5dcdb7c3d5fdea26102902a65c1"
+  },
+  "monitor": {
+    "16": 59,
+    "18": 59
+  },
+  "seeds": [
+    310365973615060921873131887401540297438,
+    315145819631954616605999259448650744849
+  ],
+  "n_per_class": 1000,
+  "uniform_n": 1000,
+  "test_rule": "exact score and label equality on new stress1 + uniform; reject all 255 incomplete masks"
+}

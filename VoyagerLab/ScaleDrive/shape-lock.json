@@ -1,0 +1,16 @@
+{
+  "rom": "13796333bb536909d8fc44d5f11fe86c21078c8bbc56a61a8706da7817d18dd7",
+  "source": "4b46017b58fd9541e9820ce5d4bdf0abe3a39017108e3e71daff447357879577",
+  "development_seed": 72021,
+  "holdout_seed": 227617861672775259414146406034387183689,
+  "n_per_class": 1000,
+  "level": 1,
+  "tests": [
+    "original synthetic",
+    "gain x3",
+    "rounded division by 2 and 4",
+    "archive pairs",
+    "exact affine transform",
+    "all missing masks"
+  ]
+}

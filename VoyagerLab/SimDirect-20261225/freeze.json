@@ -1,0 +1,107 @@
+{
+  "baseline": "0ac75334665dacef28ddec2bd8bdf222e423a37c9866070886108fef6f7413ca",
+  "encoded": "456a999609",
+  "model_bits": 36,
+  "labels": [
+    "steady",
+    "ramp",
+    "step",
+    "spike",
+    "frozen"
+  ],
+  "synthetic_per_label": 10000,
+  "levels": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "unique_per_label": 128,
+  "unique_rule": "level 1 translated into first octet ranges 0..63 and 192..255, no repeated windows",
+  "pass_rule": "identical row scores, tie handling and decisions, including rejection of incomplete masks",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "machines": {
+    "base16": {
+      "width": 16,
+      "small": false,
+      "words": [
+        21590,
+        513,
+        1285,
+        37897,
+        26962,
+        21129,
+        1
+      ],
+      "code": 137,
+      "monitor": 122,
+      "setup": 35
+    },
+    "tiny16": {
+      "width": 16,
+      "small": true,
+      "words": [
+        27205,
+        38553,
+        9
+      ],
+      "code": 150,
+      "monitor": 135,
+      "setup": 35
+    },
+    "base18": {
+      "width": 18,
+      "small": false,
+      "words": [
+        87126,
+        82048,
+        36944,
+        84560,
+        166249,
+        84
+      ],
+      "code": 137,
+      "monitor": 122,
+      "setup": 35
+    },
+    "tiny18": {
+      "width": 18,
+      "small": true,
+      "words": [
+        92741,
+        157094
+      ],
+      "code": 147,
+      "monitor": 132,
+      "setup": 35
+    }
+  },
+  "sha256": {
+    "model.py": "e279f13d3898b1f04dc319a9223e4c37cf664e33be2aee38b77f1388fe979f55",
+    "sim.c": "b4917d69eda7d7670d1b96c30d4a948ca20b38a94bd702d1c3b8c82e15558594",
+    "build.ps1": "58fa39ccf0f32f8b10895e3879bc8254a7cd892c9b9f497c3fc8911fbf8bc150",
+    "freeze.py": "be2d997c7fa597e37aeeec1a380adc2a6fcfdea44886621a6abc5bb897c9c8dc",
+    "verify.py": "4cab1458fb952536a177b8c7c651133c38cacbd2b63e6a374d0cdb99cfb80c1f",
+    "trace36.bin": "75dadc919523807d4b9af6d8cb32ceca5e369580615809d13108c0136264d694",
+    "../trace.py": "436bdf60860759c1ff1affc0af987fe05f0934c4a9d459f99a856f472527fa73",
+    "../quant.py": "36cf7b03624eed997278cc0c5783b6ba29c34130ac520fe98619e83386949661",
+    "../advisor.py": "5b2a33fb0d452f0b6a7dd9eb7de62d45085c2fda0761282961a9de711c7cdf23",
+    "../trace_core.c": "978004495e67508dc5d0774c4a52553fdd6c578872cee7b966d7aceff72604dd",
+    "../results/trace.vt": "0ac75334665dacef28ddec2bd8bdf222e423a37c9866070886108fef6f7413ca",
+    "base16.rom": "26dfdc2b3d4e3ad72a1a5b5db1d047762f488388d75a78ed352cf927e867616e",
+    "tiny16.rom": "11c63b1710d3fd660ae5077653aafe53683482257f597e5f1a64ef67477ff901",
+    "base18.rom": "cef3a6535371b527349a7885b5905451e1b182d839b0abee6b6f0d14b78cc130",
+    "tiny18.rom": "732f297d9727d41cef5f101b56fd0751cd88266b667d01e786327ad3a8d4e752"
+  },
+  "initial_dll": "29ae887a2f0bd9df2b3b711538af0090aaf40a1848ca87eaa7fd7bd4bbeed528",
+  "seeds": [
+    112874116515498776025562719197260389262,
+    54566168321132317194424177737420534739,
+    118125243207842996194985151896995295971,
+    228007617983959995055906952872092503477,
+    188581181125205164298480131698603552989,
+    65335396480528304671284055468095631055
+  ],
+  "locked_utc": "2026-12-25T16:11:17.482054+00:00"
+}

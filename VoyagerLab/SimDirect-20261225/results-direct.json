@@ -1,0 +1,97 @@
+{
+  "lock": "c4bbd028697cdef97ca2e546924c770441a80d0ba8607288f24a6989b909032a",
+  "cohorts": {
+    "stress1": {
+      "n": 5000,
+      "correct": 4957,
+      "strict_unseen_unique_n": 4000,
+      "strict_correct": 3957,
+      "digest": "96ad6c55a64fe6a449aca8e06d71b25c6631426d89712f99f5c6f57283b7b00f",
+      "mean_steps": {
+        "base16": 410.987,
+        "base18": 410.987,
+        "tiny16": 1609.987,
+        "tiny18": 1606.987,
+        "direct16": 196.987,
+        "direct18": 196.987
+      },
+      "max_steps": {
+        "base16": 418,
+        "base18": 418,
+        "tiny16": 1617,
+        "tiny18": 1614,
+        "direct16": 204,
+        "direct18": 204
+      }
+    },
+    "uniform": {
+      "n": 1000,
+      "correct": null,
+      "strict_unseen_unique_n": 1000,
+      "strict_correct": null,
+      "digest": "0fefe6c1c26df27939706d8e67e1e37596778fc10f563b8d2757b878416de329",
+      "mean_steps": {
+        "base16": 415.045,
+        "base18": 415.045,
+        "tiny16": 1614.045,
+        "tiny18": 1611.045,
+        "direct16": 201.045,
+        "direct18": 201.045
+      },
+      "max_steps": {
+        "base16": 418,
+        "base18": 418,
+        "tiny16": 1617,
+        "tiny18": 1614,
+        "direct16": 204,
+        "direct18": 204
+      }
+    }
+  },
+  "budget": {
+    "base16": {
+      "code": 137,
+      "model": 7,
+      "input": 9,
+      "reg_pc": 17,
+      "total": 170
+    },
+    "base18": {
+      "code": 137,
+      "model": 6,
+      "input": 9,
+      "reg_pc": 17,
+      "total": 169
+    },
+    "tiny16": {
+      "code": 150,
+      "model": 3,
+      "input": 9,
+      "reg_pc": 17,
+      "total": 179
+    },
+    "tiny18": {
+      "code": 147,
+      "model": 2,
+      "input": 9,
+      "reg_pc": 17,
+      "total": 175
+    },
+    "direct16": {
+      "code": 81,
+      "model": 0,
+      "input": 9,
+      "reg_pc": 17,
+      "total": 107
+    },
+    "direct18": {
+      "code": 81,
+      "model": 0,
+      "input": 9,
+      "reg_pc": 17,
+      "total": 107
+    }
+  },
+  "mask_checks": 1530,
+  "score_or_decision_mismatches": 0
+}
