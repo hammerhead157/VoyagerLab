@@ -1,0 +1,70 @@
+{
+  "stats": {
+    "v5": {
+      "blocks": 3200028,
+      "errors": 3200028,
+      "erasures": 0,
+      "rejected": 3200028,
+      "silent": 0,
+      "exact": 0
+    },
+    "v6": {
+      "blocks": 3200028,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 3200028
+    },
+    "clean": {
+      "blocks": 3200028,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 3200028
+    }
+  },
+  "files": {
+    "vy1_1979.asc": {
+      "source": "d52b1a60afa6880eb8e0d626e471ba34a7843577e648ca191c59906fb703230a",
+      "recovered": "d52b1a60afa6880eb8e0d626e471ba34a7843577e648ca191c59906fb703230a"
+    },
+    "vy1_2012.asc": {
+      "source": "5b29d2b8e8c268aca647a327c964f89c7fdf0594ba29baee0fde329ed0d07f32",
+      "recovered": "5b29d2b8e8c268aca647a327c964f89c7fdf0594ba29baee0fde329ed0d07f32"
+    },
+    "vy1_1978.asc": {
+      "source": "2bb6f7ee7fbebab22b2baee9c9d534401eeb4d95f073a50c685d695ca762d380",
+      "recovered": "2bb6f7ee7fbebab22b2baee9c9d534401eeb4d95f073a50c685d695ca762d380"
+    },
+    "vy1_1980.asc": {
+      "source": "2b7318350c14eef1a0902b0bcda25bd9248b3fb27f8649491cbb6cf01fb954c8",
+      "recovered": "2b7318350c14eef1a0902b0bcda25bd9248b3fb27f8649491cbb6cf01fb954c8"
+    },
+    "vy1_1989.asc": {
+      "source": "6fe4d843a01717c01581922500ca24b6d7f398c0a268278d3a13de22078045c3",
+      "recovered": "6fe4d843a01717c01581922500ca24b6d7f398c0a268278d3a13de22078045c3"
+    },
+    "vy1_1999.asc": {
+      "source": "9b2e9e129a6499e98f0ac9e7c3c5f654642cfa5d5478f9cbb9ce4fcdb85d2f69",
+      "recovered": "9b2e9e129a6499e98f0ac9e7c3c5f654642cfa5d5478f9cbb9ce4fcdb85d2f69"
+    },
+    "vy1_2005.asc": {
+      "source": "6fa8b49e091d6083860a1006ea118f2da36ea7533243950e721fea27e677d382",
+      "recovered": "6fa8b49e091d6083860a1006ea118f2da36ea7533243950e721fea27e677d382"
+    },
+    "vy1_2011.asc": {
+      "source": "c420f11fafc24c80ee2c74c8fa0ab582c8b33303c96208eed5612837279352f0",
+      "recovered": "c420f11fafc24c80ee2c74c8fa0ab582c8b33303c96208eed5612837279352f0"
+    },
+    "vy1_2013.asc": {
+      "source": "5f4f498c0661b6acefed44c0809fb1b1de450dd6b869f9673b581dadddb2db71",
+      "recovered": "5f4f498c0661b6acefed44c0809fb1b1de450dd6b869f9673b581dadddb2db71"
+    },
+    "vy1_2024.asc": {
+      "source": "3c366073a9f2f78d1218be7889d59808e5e6078bf79b0b2aa82783334441b21b",
+      "recovered": "3c366073a9f2f78d1218be7889d59808e5e6078bf79b0b2aa82783334441b21b"
+    }
+  }
+}

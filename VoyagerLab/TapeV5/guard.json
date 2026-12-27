@@ -1,0 +1,30 @@
+{
+  "clean": {
+    "primary": 2288,
+    "mirror": 0,
+    "blocked": 0,
+    "silent": 0,
+    "crcPassWrong": 0
+  },
+  "permanent": {
+    "primary": 0,
+    "mirror": 2288,
+    "blocked": 0,
+    "silent": 0,
+    "crcPassWrong": 0
+  },
+  "validWrong": {
+    "primary": 0,
+    "mirror": 2288,
+    "blocked": 0,
+    "silent": 0,
+    "crcPassWrong": 2288
+  },
+  "bothBad": {
+    "primary": 0,
+    "mirror": 0,
+    "blocked": 2288,
+    "silent": 0,
+    "crcPassWrong": 0
+  }
+}

@@ -1,0 +1,164 @@
+{
+  "nominal": {
+    "v5": {
+      "blocks": 2280,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 2280
+    },
+    "v6": {
+      "blocks": 2280,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 2280
+    },
+    "first": {
+      "blocks": 2280,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 2280
+    },
+    "passes": 2280
+  },
+  "stress": {
+    "v5": {
+      "blocks": 2280,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 2280
+    },
+    "v6": {
+      "blocks": 2280,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 2280
+    },
+    "first": {
+      "blocks": 2280,
+      "errors": 189,
+      "erasures": 10924,
+      "rejected": 2264,
+      "silent": 0,
+      "exact": 16
+    },
+    "passes": 6808
+  },
+  "drift": {
+    "v5": {
+      "blocks": 2280,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 2280
+    },
+    "v6": {
+      "blocks": 2280,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 2280
+    },
+    "first": {
+      "blocks": 2280,
+      "errors": 0,
+      "erasures": 316,
+      "rejected": 183,
+      "silent": 0,
+      "exact": 2097
+    },
+    "passes": 2646
+  },
+  "bursts": {
+    "v5": {
+      "blocks": 2280,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 2280
+    },
+    "v6": {
+      "blocks": 2280,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 2280
+    },
+    "first": {
+      "blocks": 2280,
+      "errors": 46,
+      "erasures": 2696,
+      "rejected": 566,
+      "silent": 0,
+      "exact": 1714
+    },
+    "passes": 3412
+  },
+  "permanent": {
+    "v5": {
+      "blocks": 2280,
+      "errors": 568,
+      "erasures": 0,
+      "rejected": 568,
+      "silent": 0,
+      "exact": 1712
+    },
+    "v6": {
+      "blocks": 2280,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 2280
+    },
+    "first": {
+      "blocks": 2280,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 2280
+    },
+    "passes": 2280
+  },
+  "random": {
+    "v5": {
+      "blocks": 2280,
+      "errors": 579,
+      "erasures": 0,
+      "rejected": 579,
+      "silent": 0,
+      "exact": 1701
+    },
+    "v6": {
+      "blocks": 2280,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 2280
+    },
+    "first": {
+      "blocks": 2280,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 2280
+    },
+    "passes": 2280
+  }
+}

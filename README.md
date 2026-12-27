@@ -1,6 +1,12 @@
 # VoyagerLab
 
-## Latest release · Tape V4
+## Latest release | Tape V6
+
+[Offline 3D drive](VoyagerLab/TapeV6/Voyager-Tape-V6.html) | [V6 results and limits](VoyagerLab/TapeV6/README.md) | [V5 benchmark](VoyagerLab/TapeV5/README.md)
+
+Download and extract the repository to run the viewer. Watch 43 matches the previous predictor in replay. Single-copy parity recovered all ten archived files under a simulated single-bit fault per frame.
+
+## Tape V4
 
 Open [Voyager-Tape-V4.html](VoyagerLab/TapeV4/Voyager-Tape-V4.html) after extracting the repository. Choose **Weak + noisy** and compare single-pass playback with same-speed and slower retries. Both adaptive policies restored all ten archived file hashes in this simulated stress test. Slowing down gave no additional recovery. Shape 89 caught only 12.3% of next-frame failures in the varying-signal experiment.
 
