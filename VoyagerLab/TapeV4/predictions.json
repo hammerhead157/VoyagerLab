@@ -1,0 +1,182 @@
+{
+  "nominal": {
+    "v3": {
+      "blocks": 13247,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 13247
+    },
+    "same": {
+      "blocks": 13247,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 13247
+    },
+    "slow": {
+      "blocks": 13247,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 13247
+    },
+    "repeat": {
+      "blocks": 13247,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 13247
+    },
+    "warnSlow": {
+      "blocks": 13247,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 13247
+    },
+    "shape": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 13231
+    },
+    "mean": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 13231
+    },
+    "last": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 0,
+      "tn": 13231
+    }
+  },
+  "stress": {
+    "v3": {
+      "blocks": 13247,
+      "errors": 1326,
+      "erasures": 65607,
+      "rejected": 13227,
+      "silent": 0,
+      "exact": 20
+    },
+    "same": {
+      "blocks": 13247,
+      "errors": 5,
+      "erasures": 0,
+      "rejected": 8,
+      "silent": 0,
+      "exact": 13239
+    },
+    "slow": {
+      "blocks": 13247,
+      "errors": 5,
+      "erasures": 0,
+      "rejected": 8,
+      "silent": 0,
+      "exact": 13239
+    },
+    "repeat": {
+      "blocks": 13247,
+      "errors": 5563,
+      "erasures": 0,
+      "rejected": 5445,
+      "silent": 0,
+      "exact": 7802
+    },
+    "warnSlow": {
+      "blocks": 13247,
+      "errors": 1326,
+      "erasures": 65607,
+      "rejected": 13227,
+      "silent": 0,
+      "exact": 20
+    },
+    "shape": {
+      "tp": 1063,
+      "fp": 2,
+      "fn": 12148,
+      "tn": 18
+    },
+    "mean": {
+      "tp": 13211,
+      "fp": 20,
+      "fn": 0,
+      "tn": 0
+    },
+    "last": {
+      "tp": 13191,
+      "fp": 20,
+      "fn": 20,
+      "tn": 0
+    }
+  },
+  "varying": {
+    "v3": {
+      "blocks": 13247,
+      "errors": 14,
+      "erasures": 3593,
+      "rejected": 2748,
+      "silent": 0,
+      "exact": 10499
+    },
+    "same": {
+      "blocks": 13247,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 13247
+    },
+    "slow": {
+      "blocks": 13247,
+      "errors": 0,
+      "erasures": 0,
+      "rejected": 0,
+      "silent": 0,
+      "exact": 13247
+    },
+    "repeat": {
+      "blocks": 13247,
+      "errors": 76,
+      "erasures": 0,
+      "rejected": 85,
+      "silent": 0,
+      "exact": 13162
+    },
+    "warnSlow": {
+      "blocks": 13247,
+      "errors": 14,
+      "erasures": 3593,
+      "rejected": 2748,
+      "silent": 0,
+      "exact": 10499
+    },
+    "shape": {
+      "tp": 338,
+      "fp": 2104,
+      "fn": 2407,
+      "tn": 8382
+    },
+    "mean": {
+      "tp": 2496,
+      "fp": 1699,
+      "fn": 249,
+      "tn": 8787
+    },
+    "last": {
+      "tp": 1647,
+      "fp": 1099,
+      "fn": 1098,
+      "tn": 9387
+    }
+  }
+}

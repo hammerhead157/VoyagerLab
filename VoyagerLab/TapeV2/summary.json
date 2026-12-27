@@ -1,0 +1,41 @@
+{
+  "stats": {
+    "0": {
+      "n": 13247,
+      "errors": 0,
+      "erasures": 0,
+      "blocked": 0,
+      "undetected": 0
+    },
+    "4": {
+      "n": 13247,
+      "errors": 0,
+      "erasures": 105976,
+      "blocked": 13247,
+      "undetected": 0
+    },
+    "9": {
+      "n": 13247,
+      "errors": 13247,
+      "erasures": 0,
+      "blocked": 13247,
+      "undetected": 0
+    },
+    "10": {
+      "n": 13247,
+      "errors": 79482,
+      "erasures": 0,
+      "blocked": 13247,
+      "undetected": 0
+    },
+    "11": {
+      "n": 13247,
+      "errors": 255988,
+      "erasures": 61940,
+      "blocked": 13247,
+      "undetected": 0
+    }
+  },
+  "raw": 25600224,
+  "rawBitsWrong": 3200028
+}

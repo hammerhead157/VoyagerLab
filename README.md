@@ -1,5 +1,13 @@
 # VoyagerLab
 
+## Latest release · Tape V4
+
+Open [Voyager-Tape-V4.html](VoyagerLab/TapeV4/Voyager-Tape-V4.html) after extracting the repository. Choose **Weak + noisy** and compare single-pass playback with same-speed and slower retries. Both adaptive policies restored all ten archived file hashes in this simulated stress test. Slowing down gave no additional recovery. Shape 89 caught only 12.3% of next-frame failures in the varying-signal experiment.
+
+[Results and reproduction](VoyagerLab/TapeV4/README.md) · [V3 transport model](VoyagerLab/TapeV3/README.md) · [V2 magnetic tape](VoyagerLab/TapeV2/README.md)
+
+## Original comparison
+
 An offline 3D tape recorder and four small signal classifiers running on a simulated 18-bit processor. Try the same eight hours of Voyager 1 magnetic-field measurements at two resolutions, then compare the decisions and instruction counts.
 
 ## Try the recorder
